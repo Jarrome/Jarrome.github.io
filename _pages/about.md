@@ -25,7 +25,6 @@ I'm interested in Robotics. My current researches are mainly related to SLAM for
 <li><strong>06/2026</strong> <a href="https://tsinghua-mars-lab.github.io/SLAM-Former/"><strong>SLAM-Former</strong></a>  was accepted to <strong>ECCV 2026</strong></li>
 <li><strong>02/2026</strong> <a href="https://arxiv.org/abs/2603.27300"><strong>Complet4R</strong></a>  was accepted to <strong>CVPR 2026</strong></li>
 <li><strong>04/2025</strong> <a href="https://jarrome.github.io/SceneFactory/"><strong>SceneFactory</strong></a>  was accepted to <strong>T-RO</strong></li>
-<li><strong>12/2024</strong> Awarded Postdoctoral Talent Introduction Program from The Ministry of Education</li>
 <li><strong>10/2024</strong> Join <a href="https://group.iiis.tsinghua.edu.cn/~marslab/#/"><strong>MARS lab</strong></a> as a Postdoc </li>
 <li><strong>09/2024</strong> Yijun successfuly defended his PhD <a href="https://opus.bibliothek.uni-wuerzburg.de/frontdoor/index/index/docId/37397"><strong>thesis</strong></a></li>
 <li><strong>07/2024</strong> Awarded Tsinghua Shuimu Scholar Program from Tsinghua Univ</li>
