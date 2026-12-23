@@ -39,6 +39,35 @@ I'm interested in Robotics. My current researches are mainly related to SLAM for
 <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20" >
     <tr onmouseout="nice_stop()" onmouseover="nice_start()">  
       <td width="25%">
+        <div class="one"> <img src="https://Jarrome.github.io/files/ReWriteSLAM.png" width="300" height="80"></div>
+      </td>
+      <td valign="top" width="75%">
+            <papertitle>
+              <a href="https://tsinghua-mars-lab.github.io/RewriteSLAM"><strong>RewriteSLAM: Rewriting Visual Memory for a Changing World</strong></a>
+            </papertitle>
+      <br>
+          Chang Sun, 
+          <strong>Yijun Yuan<sup>†</sup></strong>, 
+          Zhijian Fang, 
+          Weibang Wang, 
+          Weicheng Zheng, 
+          Junhao Huang, 
+          Minghui Qin, 
+          Yicheng Yao, 
+          Hang Zhao<sup>†</sup>
+      <br>
+        <a href="https://arxiv.org/abs/2612.34614">paper</a> |
+        <a href="https://tsinghua-mars-lab.github.io/RewriteSLAM">website</a> |
+        <a href="https://github.com/Tsinghua-MARS-Lab/RewriteSLAM">code</a>
+        <p></p>
+        We introduce RewriteSLAM, a long-term visual SLAM framework that rewrites historical scene representations and avoids accumulating redundant keyframes. 
+        <p></p>
+      </td>
+    </tr>
+</table> 
+<table width="100%" align="center" border="0" cellspacing="0" cellpadding="20" >
+    <tr onmouseout="nice_stop()" onmouseover="nice_start()">  
+      <td width="25%">
         <div class="one"> <img src="https://Jarrome.github.io/files/WSM.png" width="300" height="80"></div>
       </td>
       <td valign="top" width="75%">
